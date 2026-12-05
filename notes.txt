@@ -1,3 +1,9 @@
 initial project
 
+<<<<<<< HEAD
 login - feature added
+
+data has been udpated
+
+updated on github
+
